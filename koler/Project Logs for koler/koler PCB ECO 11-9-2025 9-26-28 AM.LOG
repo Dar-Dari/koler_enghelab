@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=M-H Pin=RELAY_T_M-H-1
+Added Pin To Net: NetName=L Pin=RELAY_T_M-H-3
+Added Pin To Net: NetName=M-L Pin=RELAY_T_M-L-1
+Added Pin To Net: NetName=L Pin=RELAY_T_M-L-3
+Added Pin To Net: NetName=POMP Pin=RELAY_T_M-POMP-1
+Added Pin To Net: NetName=L Pin=RELAY_T_M-POMP-3

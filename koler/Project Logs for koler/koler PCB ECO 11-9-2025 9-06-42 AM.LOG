@@ -1,0 +1,155 @@
+Removed Pin From Net: NetName=T_M-H Pin=Q?-1
+Removed Pin From Net: NetName=T_M-L Pin=Q?-1
+Removed Pin From Net: NetName=T_POMP Pin=Q?-1
+Change Component Designator: OldDesignator=D? NewDesignator=D_T_M-L
+Change Component Designator: OldDesignator=K? NewDesignator=RELAY_T_M-H
+Change Component Designator: OldDesignator=K? NewDesignator=RELAY_T_M-L
+Change Component Designator: OldDesignator=K? NewDesignator=RELAY_T_M-POMP
+Change Component Designator: OldDesignator=Q? NewDesignator=Q_T_M-H
+Change Component Designator: OldDesignator=Q? NewDesignator=Q_T_M-L
+Change Component Designator: OldDesignator=Q? NewDesignator=Q_T_M-POMP
+Change Component Designator: OldDesignator=R? NewDesignator=POT_LCD
+Added Component: Designator=D_T_M-H(FP-1N4007_SMD-IPC_C)
+Added Component: Designator=D_T_M-POMP(FP-1N4007_SMD-IPC_C)
+Added Component: Designator=RES_B_T_M-H(FP-RNCP1206-IPC_B)
+Add component (AddParameter): Name = "Case Code (Imperial)"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case Code (Metric)"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Features"; Value = "Moisture Resistant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.024inch"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "0.122inch"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Power Dissipation"; Value = "500mW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Terminations"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistance"; Value = "19.1kR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistor Type"; Value = "Thin Film"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "RNCP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature Coefficient"; Value = "100ppm/°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.059inch"; VariantName = "[No Variations]"
+Added Component: Designator=RES_B_T_M-L(FP-RNCP1206-IPC_B)
+Add component (AddParameter): Name = "Case Code (Imperial)"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case Code (Metric)"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Features"; Value = "Moisture Resistant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.024inch"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "0.122inch"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Power Dissipation"; Value = "500mW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Terminations"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistance"; Value = "19.1kR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistor Type"; Value = "Thin Film"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "RNCP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature Coefficient"; Value = "100ppm/°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.059inch"; VariantName = "[No Variations]"
+Added Component: Designator=RES_B_T_M-POMP(FP-RNCP1206-IPC_B)
+Add component (AddParameter): Name = "Case Code (Imperial)"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case Code (Metric)"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Features"; Value = "Moisture Resistant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.024inch"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "0.122inch"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "155°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Power Dissipation"; Value = "500mW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mount"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Terminations"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Tape and Reel"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistance"; Value = "19.1kR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistor Type"; Value = "Thin Film"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS Compliant"; Value = "Yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Series"; Value = "RNCP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature Coefficient"; Value = "100ppm/°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "0.059inch"; VariantName = "[No Variations]"
+Added Component: Designator=RN?(FP-L091S222LF-MFG)
+Add component (AddParameter): Name = "Case/Package"; Value = "SIP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Circuit Type"; Value = "Bussed"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Composition"; Value = "Thick Film"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Depth"; Value = "2.5mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "5.08mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lead Free"; Value = "Lead Free"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "22.86mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "125°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Military Standard"; Value = "Not"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "NexarPartId"; Value = "41902791"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Elements"; Value = "4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Pins"; Value = "9"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Resistors"; Value = "8"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Terminals"; Value = "9"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Bulk"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power Rating"; Value = "125mW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Radiation Hardening"; Value = "No"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Resistance"; Value = "2.2kO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Schedule B"; Value = "8533210075, 8533210075"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Temperature Coefficient"; Value = "100ppm/°C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Terminal Pitch"; Value = "2.54mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Termination"; Value = "DIP, Pin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "2%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "100V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Working Voltage"; Value = "100V"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5 Pin=D_T_M-H-1
+Added Pin To Net: NetName=+5 Pin=D_T_M-L-1
+Added Pin To Net: NetName=+5 Pin=D_T_M-POMP-1
+Added Pin To Net: NetName=GND Pin=DS?-1
+Added Pin To Net: NetName=+5 Pin=DS?-2
+Added Pin To Net: NetName=GND Pin=DS?-5
+Added Pin To Net: NetName=GND Pin=POT_LCD-1
+Added Pin To Net: NetName=+5 Pin=POT_LCD-3
+Added Pin To Net: NetName=+5 Pin=RELAY_T_M-H-2
+Added Pin To Net: NetName=+5 Pin=RELAY_T_M-L-2
+Added Pin To Net: NetName=+5 Pin=RELAY_T_M-POMP-2
+Added Pin To Net: NetName=T_M-H Pin=RES_B_T_M-H-1
+Added Pin To Net: NetName=T_M-L Pin=RES_B_T_M-L-1
+Added Pin To Net: NetName=T_POMP Pin=RES_B_T_M-POMP-1
+Added Pin To Net: NetName=GND Pin=RN?-1
+Added Pin To Net: NetName=GND Pin=U?-2
+Added Pin To Net: NetName=GND Pin=U?-29
+Added Pin To Net: NetName=+5 Pin=U?-30
+Added Pin To Net: NetName=NetD_T_M-H_2 Pin=D_T_M-H-2
+Added Pin To Net: NetName=NetD_T_M-H_2 Pin=Q_T_M-H-3
+Added Pin To Net: NetName=NetD_T_M-H_2 Pin=RELAY_T_M-H-5
+Added Net: Name=NetD_T_M-H_2
+Added Pin To Net: NetName=NetD_T_M-L_2 Pin=D_T_M-L-2
+Added Pin To Net: NetName=NetD_T_M-L_2 Pin=Q_T_M-L-3
+Added Pin To Net: NetName=NetD_T_M-L_2 Pin=RELAY_T_M-L-5
+Added Net: Name=NetD_T_M-L_2
+Added Pin To Net: NetName=NetD_T_M-POMP_2 Pin=D_T_M-POMP-2
+Added Pin To Net: NetName=NetD_T_M-POMP_2 Pin=Q_T_M-POMP-3
+Added Pin To Net: NetName=NetD_T_M-POMP_2 Pin=RELAY_T_M-POMP-5
+Added Net: Name=NetD_T_M-POMP_2
+Added Pin To Net: NetName=NetDS?_3 Pin=DS?-3
+Added Pin To Net: NetName=NetDS?_3 Pin=POT_LCD-2
+Added Net: Name=NetDS?_3
+Added Pin To Net: NetName=P-D_QB_T_M-H Pin=Q_T_M-H-1
+Added Pin To Net: NetName=P-D_QB_T_M-H Pin=RES_B_T_M-H-2
+Added Net: Name=P-D_QB_T_M-H
+Added Pin To Net: NetName=P-D_QB_T_M-L Pin=Q_T_M-L-1
+Added Pin To Net: NetName=P-D_QB_T_M-L Pin=RES_B_T_M-L-2
+Added Net: Name=P-D_QB_T_M-L
+Added Pin To Net: NetName=P-D_QB_T_M-POMP Pin=Q_T_M-POMP-1
+Added Pin To Net: NetName=P-D_QB_T_M-POMP Pin=RES_B_T_M-POMP-2
+Added Net: Name=P-D_QB_T_M-POMP
+Added Member To Class: ClassName=koler Member=Component D_T_M-H 1N4007 SMD
+Added Member To Class: ClassName=koler Member=Component D_T_M-POMP 1N4007 SMD
+Added Member To Class: ClassName=koler Member=Component Q_T_M-H MMBT2222A-7-F
+Added Member To Class: ClassName=koler Member=Component Q_T_M-POMP MMBT2222A-7-F
+Added Member To Class: ClassName=koler Member=Component RELAY_T_M-H ORWH-SH-112D1F,000
+Added Member To Class: ClassName=koler Member=Component RELAY_T_M-POMP ORWH-SH-112D1F,000
+Added Member To Class: ClassName=koler Member=Component RES_B_T_M-H RNCP1206FTD19K1
+Added Member To Class: ClassName=koler Member=Component RES_B_T_M-L RNCP1206FTD19K1
+Added Member To Class: ClassName=koler Member=Component RES_B_T_M-POMP RNCP1206FTD19K1
+Added Member To Class: ClassName=koler Member=Component RN? L091S222LF
+Added Member To Class: ClassName=koler Member=Component SW1 MJTP1212A
+Added Member To Class: ClassName=koler Member=Component U? ESP32-DEVKIT-V1

@@ -1,0 +1,7 @@
+Remove Pin=U1-23 From Net=SQL
+Change Component Designator: OldDesignator=DS1 NewDesignator=DS?
+Change Component Designator: OldDesignator=DS NewDesignator=U?
+Change Component Designator: OldDesignator=J1 NewDesignator=J?
+Change Component Designator: OldDesignator=RN1 NewDesignator=RN?
+Change Component Designator: OldDesignator=U1 NewDesignator=U?
+Add Pin To Net: Pin=U?-23 Old Net=SQL New Net=D7

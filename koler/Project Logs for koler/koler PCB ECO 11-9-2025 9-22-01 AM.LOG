@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=+5 Pin=-5
+Added Component: Designator=F_SMD(FP-0685T-MFG)
+Add component (AddParameter): Name = "RoHS Compliant"; Value = "Yes"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5 Pin=F_SMD-2
+Added Pin To Net: NetName=Net_5 Pin=-5
+Added Pin To Net: NetName=Net_5 Pin=F_SMD-1
+Added Net: Name=Net_5
+Added Member To Class: ClassName=koler Member=Component F_SMD 0685T5000-01
+Added Member To Class: ClassName=koler Member=Component U? ESP32-DEVKIT-V1

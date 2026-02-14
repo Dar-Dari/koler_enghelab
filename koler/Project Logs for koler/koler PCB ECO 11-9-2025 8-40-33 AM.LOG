@@ -1,0 +1,65 @@
+Change Component Designator: OldDesignator=SW? NewDesignator=SW1
+Change Component Designator: OldDesignator=SW? NewDesignator=SW2
+Change Component Designator: OldDesignator=SW? NewDesignator=SW3
+Change Component Designator: OldDesignator=SW? NewDesignator=SW4
+Change Component Designator: OldDesignator=SW? NewDesignator=SW5
+Added Pin To Net: NetName=T_M-H Pin=Q?-1
+Added Pin To Net: NetName=T_M-L Pin=Q?-1
+Added Pin To Net: NetName=T_POMP Pin=Q?-1
+Added Pin To Net: NetName=+3.3 Pin=SW1-3
+Added Pin To Net: NetName=+3.3 Pin=SW1-4
+Added Pin To Net: NetName=+3.3 Pin=SW2-3
+Added Pin To Net: NetName=+3.3 Pin=SW2-4
+Added Pin To Net: NetName=+3.3 Pin=SW3-3
+Added Pin To Net: NetName=+3.3 Pin=SW3-4
+Added Pin To Net: NetName=+3.3 Pin=SW4-3
+Added Pin To Net: NetName=+3.3 Pin=SW4-4
+Added Pin To Net: NetName=+3.3 Pin=SW5-3
+Added Pin To Net: NetName=+3.3 Pin=SW5-4
+Added Pin To Net: NetName=+3.3 Pin=U?-1
+Added Net: Name=+3.3
+Added Pin To Net: NetName=+5 Pin=-5
+Added Net: Name=+5
+Added Pin To Net: NetName=GND Pin=-3
+Added Pin To Net: NetName=GND Pin=Q?-2
+Added Pin To Net: NetName=GND Pin=Q?-2
+Added Pin To Net: NetName=GND Pin=Q?-2
+Added Net: Name=GND
+Added Pin To Net: NetName=M-H Pin=J?-2
+Added Net: Name=M-H
+Added Pin To Net: NetName=M-L Pin=J?-3
+Added Net: Name=M-L
+Added Pin To Net: NetName=POMP Pin=J?-1
+Added Net: Name=POMP
+Added Pin To Net: NetName=SW1 Pin=SW1-1
+Added Pin To Net: NetName=SW1 Pin=SW1-2
+Added Pin To Net: NetName=SW1 Pin=U?-5
+Added Net: Name=SW1
+Added Pin To Net: NetName=SW2 Pin=SW2-1
+Added Pin To Net: NetName=SW2 Pin=SW2-2
+Added Pin To Net: NetName=SW2 Pin=U?-8
+Added Net: Name=SW2
+Added Pin To Net: NetName=SW3 Pin=SW3-1
+Added Pin To Net: NetName=SW3 Pin=SW3-2
+Added Pin To Net: NetName=SW3 Pin=U?-27
+Added Net: Name=SW3
+Added Pin To Net: NetName=SW4 Pin=SW4-1
+Added Pin To Net: NetName=SW4 Pin=SW4-2
+Added Pin To Net: NetName=SW4 Pin=U?-28
+Added Net: Name=SW4
+Added Pin To Net: NetName=SW5 Pin=SW5-1
+Added Pin To Net: NetName=SW5 Pin=SW5-2
+Added Pin To Net: NetName=SW5 Pin=U?-3
+Added Net: Name=SW5
+Added Member To Class: ClassName=koler Member=Component K? ORWH-SH-112D1F,000
+Added Member To Class: ClassName=koler Member=Component K? ORWH-SH-112D1F,000
+Added Member To Class: ClassName=koler Member=Component Q? MMBT2222A-7-F
+Added Member To Class: ClassName=koler Member=Component Q? MMBT2222A-7-F
+Added Member To Class: ClassName=koler Member=Component SW2 MJTP1212A
+Added Member To Class: ClassName=koler Member=Component SW3 MJTP1212A
+Added Member To Class: ClassName=koler Member=Component SW4 MJTP1212A
+Added Member To Class: ClassName=koler Member=Component SW5 MJTP1212A
+Added Member To Class: ClassName=koler Member=Component U? ESP32-DEVKIT-V1
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2

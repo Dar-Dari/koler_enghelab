@@ -1,0 +1,11 @@
+Removed Pin From Net: NetName=GND Pin=DS?-16
+Removed Pin From Net: NetName=SQL Pin=U?-22
+Removed Pin From Net: NetName=D7 Pin=U?-23
+Change Component Designator: OldDesignator=DS? NewDesignator=DS1
+Change Component Designator: OldDesignator=J? NewDesignator=J1
+Change Component Designator: OldDesignator=RN? NewDesignator=RN1
+Change Component Designator: OldDesignator=U? NewDesignator=DS
+Change Component Designator: OldDesignator=U? NewDesignator=U1
+Added Pin To Net: NetName=SQL Pin=U1-23
+Change Net Name : Old Net Name=NetDS?_3 New Net Name=NetDS1_3
+Added Member To Class: ClassName=koler Member=Component U1 ESP32-DEVKIT-V1

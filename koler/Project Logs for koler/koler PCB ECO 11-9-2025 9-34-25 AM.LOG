@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=SQL Pin=TC00500-2
+Removed Pin From Net: NetName=SCL Pin=TC00500-3
+Removed Pin From Net: NetName=SDA Pin=TC00500-4
+Removed Pin From Net: NetName=+3.3 Pin=TC00500-5
+Removed Pin From Net: NetName=GND Pin=TC00500-6
+Removed Member From Class: ClassName=koler Member=TC00500
+Added Component: Designator=U?(MODULE_TC00500)
+Add component (AddParameter): Name = "Availability"; Value = "Not in stock"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "YKS"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "TC00500"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=SQL Pin=U?-2
+Added Pin To Net: NetName=SCL Pin=U?-3
+Added Pin To Net: NetName=SDA Pin=U?-4
+Added Pin To Net: NetName=+3.3 Pin=U?-5
+Added Pin To Net: NetName=GND Pin=U?-6
+Added Member To Class: ClassName=koler Member=Component U? TC00500

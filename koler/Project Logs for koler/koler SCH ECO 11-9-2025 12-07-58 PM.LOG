@@ -1,0 +1,21 @@
+Remove Pin=RELAY_T_M-L-3 From Net=SCL
+Add Pin To Net: Pin=RELAY_T_M-L-3 Old Net=SCL New Net=L
+Add Pin To Net: Pin=RN?-2 Old Net=NetRN?_2 New Net=SW2
+Add Pin To Net: Pin=RN?-3 Old Net=NetRN?_3 New Net=SW5
+Add Pin To Net: Pin=RN?-4 Old Net=NetRN?_4 New Net=SW1
+Add Pin To Net: Pin=RN?-5 Old Net=NetRN?_5 New Net=SW3
+Add Pin To Net: Pin=RN?-6 Old Net=NetRN?_6 New Net=SW4
+Add Pin To Net: Pin=RN?-7 Old Net=NetRN?_7 New Net=T_M-L
+Add Pin To Net: Pin=RN?-8 Old Net=NetRN?_8 New Net=T_M-H
+Add Pin To Net: Pin=RN?-9 Old Net=NetRN?_9 New Net=T_POMP
+Add Pin To Net: Pin=U?-22 Old Net=D7 New Net=SQL
+Change Pin Designator/Name:  Old Designator=U?-3 Old Name=D15 New Designator =SDA New Name=4
+Change Pin Designator/Name:  Old Designator=U?-8 Old Name=D5 New Designator =SCL New Name=3
+Change Pin Designator/Name:  Old Designator=U?-9 Old Name=D18 New Designator =D23 New Name=15
+Change Pin Designator/Name:  Old Designator=U?-15 Old Name=D23 New Designator =D32 New Name=21
+Change Pin Designator/Name:  Old Designator=U?-21 Old Name=D32 New Designator =D26 New Name=24
+Change Pin Designator/Name:  Old Designator=U?-22 Old Name=D33 New Designator =D25 New Name=23
+Change Pin Designator/Name:  Old Designator=U?-23 Old Name=D25 New Designator =D13 New Name=28
+Change Pin Designator/Name:  Old Designator=U?-24 Old Name=D26 New Designator =D12 New Name=27
+Change Pin Designator/Name:  Old Designator=U?-27 Old Name=D12 New Designator =D5 New Name=8
+Change Pin Designator/Name:  Old Designator=U?-28 Old Name=D13 New Designator =D18 New Name=9

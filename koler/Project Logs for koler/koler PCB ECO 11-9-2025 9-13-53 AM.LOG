@@ -1,0 +1,9 @@
+Change Component Designator: OldDesignator=U? NewDesignator=TC00500
+Added Pin To Net: NetName=+5 Pin=DS?-15
+Added Pin To Net: NetName=SCL Pin=TC00500-3
+Added Pin To Net: NetName=SDA Pin=TC00500-4
+Added Pin To Net: NetName=+3.3 Pin=TC00500-5
+Added Pin To Net: NetName=GND Pin=TC00500-6
+Added Pin To Net: NetName=SQL Pin=TC00500-2
+Added Net: Name=SQL
+Added Member To Class: ClassName=koler Member=Component U? ESP32-DEVKIT-V1
